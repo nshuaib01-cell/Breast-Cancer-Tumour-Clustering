@@ -2,7 +2,7 @@
 
 An unsupervised machine learning project identifying benign and malignant breast tumours using K-Medoid and Gaussian Mixture Model clustering, built in R.
 
-**Module:** Data Explorationg, Visualisation and Unsupervised Learning(MATH42515)
+**Module:** Machine Learning (MATH42815)
 
 ---
 

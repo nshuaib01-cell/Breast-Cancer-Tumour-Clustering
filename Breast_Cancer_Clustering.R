@@ -1,6 +1,6 @@
 # ============================================================
 # Breast Cancer Tumour Clustering
-# Module: Machine Learning (MATH42815)
+# Module: Data Exploration, Visualisation and Unsupervised Learning (MATH42515)
 # ============================================================
 
 # --- Libraries ----------------------------------------------
